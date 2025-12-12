@@ -1,0 +1,4 @@
+GET http://localhost:5000/api/v1/users?search_query=John&page=0&limit=10
+
+###
+GET http://localhost:5000/api/v1/users?page=0&limit=10
